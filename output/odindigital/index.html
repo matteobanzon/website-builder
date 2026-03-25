@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Odin Digital — More Leads. More Revenue. Guaranteed.</title>
+  <meta name="description" content="Australia's #1 data-driven marketing agency. SEO, Google Ads, Facebook Ads & more. 90-day ROI guarantee. No lock-in contracts. Book your free strategy session today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#060D2A',
+            'navy-light': '#0D1A4A',
+            'navy-card': '#0F1F55',
+            electric: '#3B6EF8',
+            'electric-light': '#5B8BFF',
+            gold: '#F5A623',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-text {
+      background: linear-gradient(135deg, #3B6EF8, #7B4FFF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-glow {
+      background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(59,110,248,0.25) 0%, transparent 70%);
+    }
+    .card-glow:hover {
+      box-shadow: 0 0 0 1px rgba(59,110,248,0.4), 0 20px 40px rgba(0,0,0,0.4);
+    }
+    .cta-btn {
+      background: linear-gradient(135deg, #3B6EF8, #5B4FFF);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(59,110,248,0.45);
+    }
+    .stat-card {
+      background: linear-gradient(135deg, rgba(59,110,248,0.12), rgba(123,79,255,0.08));
+      border: 1px solid rgba(59,110,248,0.2);
+    }
+    .faq-item summary { cursor: pointer; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item[open] summary .chevron { transform: rotate(180deg); }
+    .chevron { transition: transform 0.2s; }
+  </style>
+</head>
+
+<body class="bg-navy text-white font-sans antialiased">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-navy/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="text-xl font-bold tracking-tight">
+        Odin<span class="gradient-text">Digital</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm text-white/70">
+        <a href="#services" class="hover:text-white transition-colors">Services</a>
+        <a href="#results" class="hover:text-white transition-colors">Results</a>
+        <a href="#testimonials" class="hover:text-white transition-colors">Reviews</a>
+        <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+      </div>
+      <a href="#cta" class="cta-btn text-sm font-semibold px-5 py-2.5 rounded-lg text-white">
+        Free Strategy Session →
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-glow pt-36 pb-24 px-6 text-center">
+    <div class="max-w-4xl mx-auto">
+      <div class="inline-flex items-center gap-2 bg-electric/10 border border-electric/30 rounded-full px-4 py-1.5 text-sm text-electric mb-8">
+        <span class="w-2 h-2 bg-electric rounded-full animate-pulse"></span>
+        #1 Data-Driven Marketing Agency in Australia
+      </div>
+
+      <h1 class="text-5xl md:text-7xl font-black leading-[1.05] tracking-tight mb-6">
+        More Leads.<br />
+        More Revenue.<br />
+        <span class="gradient-text">Guaranteed in 90 Days.</span>
+      </h1>
+
+      <p class="text-xl md:text-2xl text-white/60 max-w-2xl mx-auto mb-10 leading-relaxed">
+        You've probably tried an agency before and got burned. We're different — if we don't deliver ROI in 90 days, you don't pay. No lock-in contracts. No excuses.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="#cta" class="cta-btn font-bold text-lg px-8 py-4 rounded-xl text-white w-full sm:w-auto">
+          Book Your Free Strategy Session →
+        </a>
+        <a href="#results" class="text-white/60 hover:text-white transition-colors text-sm underline underline-offset-4">
+          See our client results first
+        </a>
+      </div>
+
+      <!-- Trust badges -->
+      <div class="flex flex-wrap justify-center gap-6 mt-12 text-sm text-white/40">
+        <span>✓ No lock-in contracts</span>
+        <span>✓ No setup fees</span>
+        <span>✓ 90-day ROI guarantee</span>
+        <span>✓ Free strategy session</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="py-16 px-6 border-y border-white/10 bg-navy-light">
+    <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="stat-card rounded-2xl p-6 text-center">
+        <div class="text-4xl font-black text-white mb-1">$574M+</div>
+        <div class="text-sm text-white/50">Client Revenue Generated</div>
+      </div>
+      <div class="stat-card rounded-2xl p-6 text-center">
+        <div class="text-4xl font-black text-white mb-1">540%</div>
+        <div class="text-sm text-white/50">Average Client ROI</div>
+      </div>
+      <div class="stat-card rounded-2xl p-6 text-center">
+        <div class="text-4xl font-black text-white mb-1">95%</div>
+        <div class="text-sm text-white/50">Client Retention Rate</div>
+      </div>
+      <div class="stat-card rounded-2xl p-6 text-center">
+        <div class="text-4xl font-black text-white mb-1">173</div>
+        <div class="text-sm text-white/50">Five-Star Reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM SECTION -->
+  <section class="py-24 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-4xl md:text-5xl font-black mb-6">
+        Most agencies take your money and disappear.
+      </h2>
+      <p class="text-xl text-white/60 mb-12 leading-relaxed">
+        You've seen it before. Vague reports. Excuses. No real results. Meanwhile your competitors are pulling leads you should be getting.
+      </p>
+      <div class="grid md:grid-cols-3 gap-6 text-left">
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <div class="text-2xl mb-3">😤</div>
+          <h3 class="font-bold mb-2">Wasted ad spend</h3>
+          <p class="text-white/50 text-sm">You're throwing money at campaigns with no clear ROI or accountability.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <div class="text-2xl mb-3">📉</div>
+          <h3 class="font-bold mb-2">Invisible on Google</h3>
+          <p class="text-white/50 text-sm">Your competitors rank on page 1. You're on page 3. Every day costs you customers.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <div class="text-2xl mb-3">🔄</div>
+          <h3 class="font-bold mb-2">Locked into contracts</h3>
+          <p class="text-white/50 text-sm">Stuck paying for 12 months even when the agency stops delivering. That ends here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="py-24 px-6 bg-navy-light">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-black mb-4">
+          Here's what working with us actually looks like.
+        </h2>
+        <p class="text-xl text-white/60 max-w-2xl mx-auto">
+          We build data-driven campaigns that are optimised every week — not set-and-forgotten.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-navy-card border border-white/10 rounded-2xl p-8 card-glow transition-all">
+          <div class="w-12 h-12 rounded-xl bg-electric/20 flex items-center justify-center text-2xl mb-6">🔍</div>
+          <h3 class="text-xl font-bold mb-3">SEO That Actually Ranks</h3>
+          <p class="text-white/60 leading-relaxed">
+            We put you in front of people already searching for what you sell. No fluff, no filler — technical SEO, content, and links that move the needle.
+          </p>
+        </div>
+        <div class="bg-navy-card border border-white/10 rounded-2xl p-8 card-glow transition-all">
+          <div class="w-12 h-12 rounded-xl bg-electric/20 flex items-center justify-center text-2xl mb-6">📢</div>
+          <h3 class="text-xl font-bold mb-3">Google & Meta Ads</h3>
+          <p class="text-white/60 leading-relaxed">
+            Every dollar tracked. We've helped clients go from 2x ROAS to 6x in 90 days. Your ad spend works harder when the data drives every decision.
+          </p>
+        </div>
+        <div class="bg-navy-card border border-white/10 rounded-2xl p-8 card-glow transition-all">
+          <div class="w-12 h-12 rounded-xl bg-electric/20 flex items-center justify-center text-2xl mb-6">🎯</div>
+          <h3 class="text-xl font-bold mb-3">Conversion-Focused Web Design</h3>
+          <p class="text-white/60 leading-relaxed">
+            A beautiful site that doesn't convert is just a brochure. We build websites built to turn visitors into customers — with a 90-day performance guarantee.
+          </p>
+        </div>
+        <div class="bg-navy-card border border-white/10 rounded-2xl p-8 card-glow transition-all">
+          <div class="w-12 h-12 rounded-xl bg-electric/20 flex items-center justify-center text-2xl mb-6">🚀</div>
+          <h3 class="text-xl font-bold mb-3">Sales Funnels & Automation</h3>
+          <p class="text-white/60 leading-relaxed">
+            We design the path from first click to closed sale. Our clients see an average 47% improvement in lead-to-customer conversion rate.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS / SOCIAL PROOF -->
+  <section id="results" class="py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-black mb-4">Real results for real businesses.</h2>
+        <p class="text-xl text-white/60">These aren't vanity metrics. These are revenue outcomes.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-navy-light border border-white/10 rounded-2xl p-8">
+          <div class="text-3xl font-black text-electric mb-2">2x → 6x</div>
+          <div class="font-semibold mb-3">ROAS in 90 days</div>
+          <p class="text-white/50 text-sm">A paid ads client doubled their return on ad spend within 3 months of switching to Odin Digital.</p>
+        </div>
+        <div class="bg-navy-light border border-white/10 rounded-2xl p-8">
+          <div class="text-3xl font-black text-electric mb-2">+190%</div>
+          <div class="font-semibold mb-3">More appointment bookings</div>
+          <p class="text-white/50 text-sm">A Subiaco healthcare provider boosted bookings by 190% using our targeted local SEO strategy.</p>
+        </div>
+        <div class="bg-navy-light border border-white/10 rounded-2xl p-8">
+          <div class="text-3xl font-black text-electric mb-2">0 → 50+</div>
+          <div class="font-semibold mb-3">Monthly leads in 10 weeks</div>
+          <p class="text-white/50 text-sm">A Western Sydney trades business went from zero online leads to 50+ per month in just 10 weeks.</p>
+        </div>
+        <div class="bg-navy-light border border-white/10 rounded-2xl p-8">
+          <div class="text-3xl font-black text-electric mb-2">$20k → $100k+</div>
+          <div class="font-semibold mb-3">Monthly revenue</div>
+          <p class="text-white/50 text-sm">An e-commerce client 5x'd their monthly revenue after a product launch campaign. Still running 5 years later.</p>
+        </div>
+        <div class="bg-navy-light border border-white/10 rounded-2xl p-8">
+          <div class="text-3xl font-black text-electric mb-2">2x</div>
+          <div class="font-semibold mb-3">Qualified leads in 4 months</div>
+          <p class="text-white/50 text-sm">A CBD financial advisory firm doubled qualified leads within 4 months of starting with us.</p>
+        </div>
+        <div class="bg-navy-light border border-white/10 rounded-2xl p-8">
+          <div class="text-3xl font-black text-electric mb-2">30+</div>
+          <div class="font-semibold mb-3">Phone calls in 2 weeks</div>
+          <p class="text-white/50 text-sm">A Perth window cleaning business got 30+ inbound calls in their first two weeks live.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="py-24 px-6 bg-navy-light">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <div class="flex items-center justify-center gap-1 mb-4">
+          <span class="text-gold text-2xl">★★★★★</span>
+          <span class="text-white/60 ml-2">5.0 · 173 reviews</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-black">What clients say.</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-navy border border-white/10 rounded-2xl p-8">
+          <div class="flex gap-1 mb-4 text-gold text-sm">★★★★★</div>
+          <p class="text-white/80 mb-6 leading-relaxed italic">
+            "Lucas & the agency is honestly one of the best things that ever happened to my business. Working with the Odin team feels incredibly personalised — they actually care about your results."
+          </p>
+          <div class="text-sm text-white/40">— Verified Trustpilot Review</div>
+        </div>
+        <div class="bg-navy border border-white/10 rounded-2xl p-8">
+          <div class="flex gap-1 mb-4 text-gold text-sm">★★★★★</div>
+          <p class="text-white/80 mb-6 leading-relaxed italic">
+            "Matteo's knowledge of Facebook and Google ad optimisation has saved my business thousands of dollars and brought in hundreds of thousands in new clientele."
+          </p>
+          <div class="text-sm text-white/40">— Verified Client Review</div>
+        </div>
+        <div class="bg-navy border border-white/10 rounded-2xl p-8">
+          <div class="flex gap-1 mb-4 text-gold text-sm">★★★★★</div>
+          <p class="text-white/80 mb-6 leading-relaxed italic">
+            "Very reliable, knowledgeable, and professional. Working with them has helped me grow my business consistently — I wouldn't go anywhere else."
+          </p>
+          <div class="text-sm text-white/40">— Verified Trustpilot Review</div>
+        </div>
+        <div class="bg-navy border border-white/10 rounded-2xl p-8">
+          <div class="flex gap-1 mb-4 text-gold text-sm">★★★★★</div>
+          <p class="text-white/80 mb-6 leading-relaxed italic">
+            "Revenue up 180% since we started. The team delivers on what they promise — specific numbers, specific results. That's rare in this industry."
+          </p>
+          <div class="text-sm text-white/40">— Verified Client Review</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-24 px-6">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-black text-center mb-16">Common questions.</h2>
+
+      <div class="space-y-4">
+        <details class="faq-item bg-navy-light border border-white/10 rounded-2xl px-6">
+          <summary class="flex items-center justify-between py-5 font-semibold">
+            What's the 90-day ROI guarantee?
+            <span class="chevron text-electric text-xl ml-4">↓</span>
+          </summary>
+          <p class="text-white/60 pb-5 leading-relaxed">
+            Simple: if we don't deliver a measurable return on investment within 90 days, you don't pay. We put our money where our mouth is. Most agencies talk about results — we guarantee them.
+          </p>
+        </details>
+
+        <details class="faq-item bg-navy-light border border-white/10 rounded-2xl px-6">
+          <summary class="flex items-center justify-between py-5 font-semibold">
+            Are there lock-in contracts?
+            <span class="chevron text-electric text-xl ml-4">↓</span>
+          </summary>
+          <p class="text-white/60 pb-5 leading-relaxed">
+            No. Zero. We don't believe in trapping clients. You stay because the results are good, not because a contract forces you to. Cancel any time.
+          </p>
+        </details>
+
+        <details class="faq-item bg-navy-light border border-white/10 rounded-2xl px-6">
+          <summary class="flex items-center justify-between py-5 font-semibold">
+            How much does it cost?
+            <span class="chevron text-electric text-xl ml-4">↓</span>
+          </summary>
+          <p class="text-white/60 pb-5 leading-relaxed">
+            It depends on the service and scale. SEO typically starts from $2,000/month. Google and Facebook Ads management starts from $1,500/month. Web design projects range from $4,500 to $30,000+. Book a free strategy session and we'll give you an exact quote based on your goals.
+          </p>
+        </details>
+
+        <details class="faq-item bg-navy-light border border-white/10 rounded-2xl px-6">
+          <summary class="flex items-center justify-between py-5 font-semibold">
+            How quickly can I expect results?
+            <span class="chevron text-electric text-xl ml-4">↓</span>
+          </summary>
+          <p class="text-white/60 pb-5 leading-relaxed">
+            Paid ads (Google/Facebook) typically show results within the first 2–4 weeks. SEO is a longer game — most clients see meaningful ranking improvements within 60–90 days. That's why we guarantee results in 90 days or you don't pay.
+          </p>
+        </details>
+
+        <details class="faq-item bg-navy-light border border-white/10 rounded-2xl px-6">
+          <summary class="flex items-center justify-between py-5 font-semibold">
+            What industries do you work with?
+            <span class="chevron text-electric text-xl ml-4">↓</span>
+          </summary>
+          <p class="text-white/60 pb-5 leading-relaxed">
+            We work across healthcare, legal, finance, property, trades, e-commerce, SaaS, and more. We have dedicated strategies for 41+ industries — so we're not guessing when we work with you, we're applying what's already working.
+          </p>
+        </details>
+
+        <details class="faq-item bg-navy-light border border-white/10 rounded-2xl px-6">
+          <summary class="flex items-center justify-between py-5 font-semibold">
+            What does the free strategy session include?
+            <span class="chevron text-electric text-xl ml-4">↓</span>
+          </summary>
+          <p class="text-white/60 pb-5 leading-relaxed">
+            A real conversation with our team — no pitching, no sales pressure. We'll audit your current marketing, identify the biggest opportunities, and map out exactly what we'd do to grow your revenue. Even if you don't work with us, you'll leave with a clear action plan.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="cta" class="py-24 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <div class="bg-navy-card border border-electric/30 rounded-3xl p-12"
+           style="background: linear-gradient(135deg, rgba(59,110,248,0.15) 0%, rgba(123,79,255,0.10) 100%);">
+        <h2 class="text-4xl md:text-5xl font-black mb-4">
+          Ready to grow?
+        </h2>
+        <p class="text-xl text-white/60 mb-8 leading-relaxed">
+          Book your free strategy session. No commitment. No hard sell.<br />
+          Just a clear plan for how you can get more leads and revenue.
+        </p>
+
+        <a href="tel:+611800929024"
+           class="cta-btn inline-block font-bold text-xl px-10 py-5 rounded-xl text-white mb-6">
+          Book Your Free Strategy Session →
+        </a>
+
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-white/40 mt-6">
+          <span>✓ 90-day ROI guarantee</span>
+          <span>✓ No lock-in contracts</span>
+          <span>✓ No setup fees</span>
+        </div>
+
+        <div class="mt-8 pt-8 border-t border-white/10">
+          <p class="text-white/40 text-sm">Or reach us directly</p>
+          <div class="flex flex-wrap justify-center gap-6 mt-3 text-sm">
+            <a href="tel:+611800929024" class="text-electric hover:text-electric-light transition-colors">+61 1800 929 024</a>
+            <a href="mailto:hello@odindigital.com.au" class="text-electric hover:text-electric-light transition-colors">hello@odindigital.com.au</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 py-12 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <div class="text-xl font-bold mb-1">Odin<span class="gradient-text">Digital</span></div>
+        <div class="text-white/40 text-sm">Australia's #1 Data-Driven Marketing Agency</div>
+      </div>
+      <div class="flex flex-wrap gap-6 text-sm text-white/40">
+        <span>SEO</span>
+        <span>Google Ads</span>
+        <span>Facebook Ads</span>
+        <span>Web Design</span>
+        <span>Sales Funnels</span>
+      </div>
+      <div class="text-white/30 text-sm">
+        © 2026 Odin Digital. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
